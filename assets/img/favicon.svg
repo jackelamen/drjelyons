@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Dr. James E. Lyons, Sr.">
+  <defs>
+    <!-- Oxblood field, sampled from the site's hero gradient.
+         userSpaceOnUse keeps this portable across SVG renderers. -->
+    <linearGradient id="field" gradientUnits="userSpaceOnUse"
+                    x1="6" y1="0" x2="40" y2="64">
+      <stop offset="0"    stop-color="#5c2513"/>
+      <stop offset="0.46" stop-color="#43190d"/>
+      <stop offset="1"    stop-color="#210d06"/>
+    </linearGradient>
+    <!-- Warm ember glow, upper right — echoes .hero's radial highlight -->
+    <radialGradient id="glow" gradientUnits="userSpaceOnUse"
+                    cx="48.6" cy="9" r="47">
+      <stop offset="0" stop-color="#b34a2b" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#b34a2b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="64" height="64" rx="10" fill="url(#field)"/>
+  <rect width="64" height="64" rx="10" fill="url(#glow)"/>
+
+  <!-- Gold hairline frame — the bookplate motif used throughout the site -->
+  <rect x="3.4" y="3.4" width="57.2" height="57.2" rx="7.2"
+        fill="none" stroke="#c69540" stroke-opacity="0.5" stroke-width="1.3"/>
+
+  <!-- Serif J, drawn as paths so it renders without a webfont.
+       Shadow copy first for a struck/gilt depth. -->
+  <g>
+    <path transform="translate(0.6 1.2)" fill="#2b0f06" fill-opacity="0.55"
+          d="M25.2 14 L49.2 14 L49.2 20 L41.7 20 L41.7 36
+             C41.7 44.5 36.7 50 28.7 50
+             C21.7 50 16.7 46 14.7 39.5
+             L21 37.2
+             C22.2 41.5 25 44.2 28.5 44.2
+             C32 44.2 33.7 41.5 33.7 36
+             L33.7 20 L25.2 20 Z"/>
+    <path fill="#e2bd74"
+          d="M25.2 14 L49.2 14 L49.2 20 L41.7 20 L41.7 36
+             C41.7 44.5 36.7 50 28.7 50
+             C21.7 50 16.7 46 14.7 39.5
+             L21 37.2
+             C22.2 41.5 25 44.2 28.5 44.2
+             C32 44.2 33.7 41.5 33.7 36
+             L33.7 20 L25.2 20 Z"/>
+  </g>
+</svg>
